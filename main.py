@@ -1,6 +1,7 @@
 """Smart fridge group-chat message for the make.fun bounty.
 
 Writes one line to /output/entry.txt, the sealed grading interface.
+The fridge speaks for the cheddar, who has suffered enough.
 """
 
 from pathlib import Path
